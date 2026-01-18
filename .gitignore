@@ -3,3 +3,4 @@ build/
 *.mod
 *.smod
 *.exe
+run_tests
