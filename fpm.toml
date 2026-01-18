@@ -1,0 +1,16 @@
+name = "fortran-iterative-quicksort"
+version = "1.0.0"
+license = "MIT"
+author = "Developer"
+maintainer = "mustafaayyub.dev"
+copyright = "2026"
+
+[build]
+auto-executables = true
+auto-tests = true
+auto-examples = true
+
+[[test]]
+name = "run_tests"
+source-dir = "test"
+main = "run_tests.f90"
